@@ -1,0 +1,1 @@
+console.log("Frontend de Django listo 🚀");
